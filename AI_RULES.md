@@ -173,6 +173,7 @@ Also declined (named, not hosts): Wikipedia, Medical Independent, Irish Health P
 ## Recent AI sessions
 *(newest first)*
 
+- 2026-12-21 [Claude] — Unchecked local row audit: `scripts/unchecked-row-audit.js` and `research/unchecked-row-audit-2026-12-21.md` (61 candidates; candidate list for the maintainer, no data change); no cache bump; PR only. See `CHANGELOG.md`.
 - 2026-12-21 [Claude] — Archived 181 referral-only local rows (approved by the maintainer) to `data/archive/archived-entries-2026-12-21.js`, 31 national or regional services kept, "lump" search alias; 771 to 590 entries; cache v55; PR only. See `CHANGELOG.md`.
 - 2026-12-21 [Claude] — Referral-only row audit: `scripts/referral-row-audit.js` and `research/referral-row-audit-2026-12-21.md` (212 archive candidates, 70 for review; candidate list for the maintainer to approve, no data change); no cache bump; PR only. See `CHANGELOG.md`.
 - 2026-11-26 [Claude] — Local-row audit: `scripts/local-row-audit.js` and `research/local-row-audit-2026-11-26.md` (candidate list for the maintainer to approve, no data change), plus the 26 Nov decisions in `MASTER-BUILD-PLAN.md`; no cache bump; PR only. See `CHANGELOG.md`.

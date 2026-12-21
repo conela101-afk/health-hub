@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21 [Claude] (unchecked local row audit)
+- New read-only `scripts/unchecked-row-audit.js` writes `research/unchecked-row-audit-2026-12-21.md`, run after the referral-only archive (#157): 61 unchecked local rows (32 `verify: true`, 29 with no `checked` date) as archive candidates; 163 safety rows kept whether checked or not (131 of them unchecked); 128 checked local rows kept. Candidate list only; no `data.js` change, nothing archived, no cache bump.
+
 ## 2026-12-21 [Claude] (archive referral-only local rows)
 - The maintainer approved removing the referral-only clinics from `research/referral-row-audit-2026-12-21.md` (21 Dec 2026). 181 local rows reached only by GP or consultant referral moved from `ENTRIES` to `data/archive/archived-entries-2026-12-21.js`, not loaded by the app. Entries 771 to 590. Unknown `#/entry/<id>` links already show the "no longer listed" page.
 - 31 audit candidates were kept because they are national or regional services rather than local clinics: the eight designated cancer centres, SLRON, the NI Cancer Centre and cancer units, the regional fertility hubs and endometriosis hubs, NI regional genetics, nephrology, haematology, orthopaedics and immunology, Belfast kidney transplant, St James's cancer genetics, Beaumont ILD, CHI paediatric allergy, LauraLynn, the two NI hospices and Cuan Mhuire.
