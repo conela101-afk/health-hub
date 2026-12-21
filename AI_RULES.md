@@ -173,6 +173,7 @@ Also declined (named, not hosts): Wikipedia, Medical Independent, Irish Health P
 ## Recent AI sessions
 *(newest first)*
 
+- 2026-12-21 [Claude] — Archived 181 referral-only local rows (approved by the maintainer) to `data/archive/archived-entries-2026-12-21.js`, 31 national or regional services kept, "lump" search alias; 771 to 590 entries; cache v55; PR only. See `CHANGELOG.md`.
 - 2026-12-21 [Claude] — Referral-only row audit: `scripts/referral-row-audit.js` and `research/referral-row-audit-2026-12-21.md` (212 archive candidates, 70 for review; candidate list for the maintainer to approve, no data change); no cache bump; PR only. See `CHANGELOG.md`.
 - 2026-11-26 [Claude] — Local-row audit: `scripts/local-row-audit.js` and `research/local-row-audit-2026-11-26.md` (candidate list for the maintainer to approve, no data change), plus the 26 Nov decisions in `MASTER-BUILD-PLAN.md`; no cache bump; PR only. See `CHANGELOG.md`.
 - 2026-11-25 [Claude] — Repo cuts, five PRs A to E: Find a facility snapshot replaced by register links (A), 75 local rows archived (B), duplicate-listing comparison with no change (C), repo tidy-up and `scripts/list-unverified.js` (D), honest footer and `#/about-health-hub` (E); cache v51 (A), v52 (B), v53 (E), one bump per PR in merge order; PR only. See `CHANGELOG.md` and `GAPS.md`.
