@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21 [Claude] (referral-only row audit)
+- New read-only `scripts/referral-row-audit.js` writes `research/referral-row-audit-2026-12-21.md`: a wider shrink than the 26 Nov rule, from the maintainer's 21 Dec direction (move from a directory toward signposting and toolkits; keep crisis rows). Local rows reached only by GP or consultant referral are archive candidates (212); safety rows (163) and self-referral or walk-in rows (88) are kept; national or supra-regional centres and rows with no stated route are listed for review (70). Per-county counts after, and 8 candidates whose tips should move into condition or pathway notes first. Candidate list only; no `data.js` change, nothing archived, no cache bump.
+
 ## 2026-11-26 [Claude] (local-row audit and 26 Nov decisions)
 - New read-only `scripts/local-row-audit.js` writes `research/local-row-audit-2026-11-26.md`: every local row with a covering official finder (if any) and a keep or archive suggestion, per-county counts before and after, and finder gaps as research leads. Candidate list only; no `data.js` change, nothing archived, no cache bump.
 - `MASTER-BUILD-PLAN.md`: "Decisions 26 Nov 2026" block (no custom domain, directory shrink rule with maintainer approval first, "Nobody replied?" as the next gated build, content pillars still open).
