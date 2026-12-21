@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 [Claude] (archive referral-only local rows)
+- The maintainer approved removing the referral-only clinics from `research/referral-row-audit-2026-12-21.md` (21 Dec 2026). 181 local rows reached only by GP or consultant referral moved from `ENTRIES` to `data/archive/archived-entries-2026-12-21.js`, not loaded by the app. Entries 771 to 590. Unknown `#/entry/<id>` links already show the "no longer listed" page.
+- 31 audit candidates were kept because they are national or regional services rather than local clinics: the eight designated cancer centres, SLRON, the NI Cancer Centre and cancer units, the regional fertility hubs and endometriosis hubs, NI regional genetics, nephrology, haematology, orthopaedics and immunology, Belfast kidney transplant, St James's cancer genetics, Beaumont ILD, CHI paediatric allergy, LauraLynn, the two NI hospices and Cuan Mhuire.
+- Search: "lump" and "breast lump" aliased to Gynaecological & Breast Cancer (the only archived match was a private Dublin breast clinic). The search audit's zero-result list is back to the 8 known gaps.
+- The 8 candidates with a practical tip (listed in the audit) are archived with their text intact; moving the tips into condition notes is a content pass, held under the P0 rule.
+- Cache v55.
+
 ## 2026-12-21 [Claude] (referral-only row audit)
 - New read-only `scripts/referral-row-audit.js` writes `research/referral-row-audit-2026-12-21.md`: a wider shrink than the 26 Nov rule, from the maintainer's 21 Dec direction (move from a directory toward signposting and toolkits; keep crisis rows). Local rows reached only by GP or consultant referral are archive candidates (212); safety rows (163) and self-referral or walk-in rows (88) are kept; national or supra-regional centres and rows with no stated route are listed for review (70). Per-county counts after, and 8 candidates whose tips should move into condition or pathway notes first. Candidate list only; no `data.js` change, nothing archived, no cache bump.
 
